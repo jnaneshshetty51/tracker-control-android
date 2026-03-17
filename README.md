@@ -1,10 +1,12 @@
 # TrackerControl for Android
 
-[![Crowdin](https://badges.crowdin.net/trackercontrol/localized.svg)](https://crowdin.com/project/trackercontrol) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-**A feature-reduced iOS version is in the making. This is designed as a website and only allows tracker analysis (but no tracker blocking). See [here](https://ios.trackercontrol.org).**
+> **Fork** of [TrackerControl/tracker-control-android](https://github.com/TrackerControl/tracker-control-android) — maintained by [@jnaneshshetty51](https://github.com/jnaneshshetty51)
 
-*If you have missing features or bugs, join the [community](#communities), use the [issue tracker](https://github.com/TrackerControl/tracker-control-android/issues), or contact Konrad directly (<hello@trackercontrol.org>)!*
+TrackerControl is an Android app that allows users to monitor and control the widespread, ongoing, hidden data collection in mobile apps about user behaviour ('tracking').
+
+**Original project:** For missing features or bugs in the upstream project, use the [upstream issue tracker](https://github.com/TrackerControl/tracker-control-android/issues) or contact Konrad directly (<hello@trackercontrol.org>).
 
 TrackerControl is an Android app that allows users to monitor and control the widespread,
 ongoing, hidden data collection in mobile apps about user behaviour ('tracking').
